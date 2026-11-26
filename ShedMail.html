@@ -25,9 +25,11 @@ h2{color:#eff5fb}.sub{color:#9aa9bc}
 .status{color:#75d7ed}footer{color:#8292a8}
 @media(max-width:830px){.hero:after{right:-125px;opacity:.65}}
  .email-editor p[data-paragraph-id]{border-radius:4px;transition:background .12s,box-shadow .12s}.email-editor p[data-paragraph-id]:hover{background:rgba(73,195,227,.055);box-shadow:0 0 0 4px rgba(73,195,227,.055);cursor:text}.email-editor p[data-paragraph-id]:focus{outline:1px dashed #49c3e3;outline-offset:4px}.nav-actions{display:flex;gap:6px;margin-left:auto}.nav-actions .tab.creator{margin-left:0}.tab.creator{font-size:11px;padding:7px 10px}#emailTypeBody{min-height:180px}
+.site-nav{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0 0 14px}.site-nav a{display:inline-flex;align-items:center;min-height:36px;padding:7px 12px;border:1px solid #29384b;border-radius:999px;background:#121c2b;color:#b9c6d7;text-decoration:none;font-size:12px;font-weight:750}.site-nav a:hover{border-color:#49c3e3;color:#e8f7fb}.site-nav a[aria-current="page"]{background:#123349;border-color:#247596;color:#82def4;box-shadow:inset 0 0 0 1px rgba(73,195,227,.12)}
 </style>
 </head>
 <body><main class="shell">
+<nav class="site-nav" aria-label="Main navigation"><a href="index.html">⌂ Home</a><a href="ShedMail.html" aria-current="page">✉️ ShedMail</a><a href="InsulationCalculator.html">🧊 Shed calculators</a></nav>
 <header class="hero"><div class="eyebrow">Action Sheds · Customer communication</div><h1>ShedMail</h1><p>Choose an email type, then build or edit your message.</p></header>
 <nav class="tabs" id="emailTypes" aria-label="ShedMail email types"><button class="tab mode" data-mode="quote" aria-selected="true">Quote email</button><button class="tab mode" data-mode="google" aria-selected="false">Google lead qualifier</button><button class="tab mode" data-mode="garden" aria-selected="false">Garden shed referral</button><span id="customEmailModes" style="display:contents"></span><span class="nav-actions"><button class="tab creator" id="tabCreate" aria-selected="false">Add paragraph</button><button class="tab creator" id="tabEmailCreate" aria-selected="false">Add email</button></span></nav>
 <section class="view active" id="generator"><div class="layout"><div>
